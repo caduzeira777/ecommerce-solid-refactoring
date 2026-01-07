@@ -1,4 +1,6 @@
 # 🛒 E-commerce Refatorado com SOLID
+rga:202426610031
+nome do aluno:Carlos Eduardo Fontenelle Pelito
 
 > Trabalho de Engenharia de Software - Refatoração aplicando os 5 princípios SOLID
 
